@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGOBOKA Etienne</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 240px;
+      height: 100%;
+      background: #2f2f70;
+      padding: 20px;
+      color: white;
+      overflow-y: auto;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 22px;
+      border-bottom: 2px solid #fff;
+      padding-bottom: 10px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 10px;
+      text-decoration: none;
+      margin: 6px 0;
+      transition: 0.3s;
+      border-radius: 6px;
+    }
+
+    .sidebar a:hover {
+      background: #44449c;
+    }
+
+    .submenu {
+      margin-left: 15px;
+      display: none;
+    }
+
+    .sidebar .dropdown:hover .submenu {
+      display: block;
+    }
+
+    /* Main content */
+    .main {
+      margin-left: 260px;
+      padding: 20px;
+    }
+
+    .hero {
+      background: url("https://images.pexels.com/photos/3184431/pexels-photo-3184431.jpeg") no-repeat center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .section {
+      margin: 40px 0;
+    }
+
+    .section h2 {
+      color: #2f2f70;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #ccc;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>NGOBOKA Etienne</h2>
+    <a href="#home">Home</a>
+    <div class="dropdown">
+      <a href="#about">About</a>
+      <div class="submenu">
+        <a href="#about">Who I Am</a>
+        <a href="#classes">Classes</a>
+        <a href="#activities">Activities</a>
+      </div>
+    </div>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <h1>NGOBOKA Etienne</h1>
+      <p>22 years old | Future Businessman</p>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <h2>About Me</h2>
+      <p>Hello, I’m <strong>NGOBOKA Etienne</strong>, 22 years old.  
+      I am passionate about business and entrepreneurship.  
+      My dream is to become a successful businessman, create opportunities for others, and make a positive impact in my community.</p>
+    </section>
+
+    <!-- Classes -->
+    <section class="section" id="classes">
+      <h2>Classes</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.pexels.com/photos/4144222/pexels-photo-4144222.jpeg" alt="Learning">
+          <h3>Education</h3>
+          <p>Graduate with strong interest in business studies and practical skills.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" alt="Strengths">
+          <h3>My Strengths</h3>
+          <p>Highly motivated, inspired by family support, and eager to learn new skills.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg" alt="Goals">
+          <h3>My Goals</h3>
+          <p>Becoming a businessman and studying in a high-ranking university.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="section" id="activities">
+      <h2>Activities</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.pexels.com/photos/2566586/pexels-photo-2566586.jpeg" alt="Robotics">
+          <h3>Robotics</h3>
+          <p>Exploring technology and innovation to improve problem-solving.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.pexels.com/photos/164938/pexels-photo-164938.jpeg" alt="Band">
+          <h3>Band</h3>
+          <p>Enjoying teamwork, leadership, and creativity through music.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>If you’d like to reach me, feel free to email me at:</p>
+      <p><strong>ngobokaetienne113@gmail.com</strong></p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 NGOBOKA Etienne | All rights reserved</p>
+    </footer>
+  </div>
+
+</body>
+</html>
